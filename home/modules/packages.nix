@@ -8,6 +8,7 @@
     zed-editor
     zed-discord-presence
     obsidian
+    neovim
 
     # Hyprland
     hyprpaper
