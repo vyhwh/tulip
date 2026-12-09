@@ -9,8 +9,6 @@
     ./modules/cli/fish.nix
     ./modules/cli/git.nix
     ./modules/cli/starship.nix
-    ./modules/cli/neovim.nix
-    ./modules/cli/vim.nix
 
     ./modules/terminal/ghostty.nix
     ./modules/packages.nix
